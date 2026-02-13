@@ -43,3 +43,13 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# studio / local environment
+.idx
+.modified
+
+# firebase local cache
+.firebase/
+
+# logs
+*.log
