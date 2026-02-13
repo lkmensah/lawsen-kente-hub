@@ -1,0 +1,14 @@
+
+[
+  {
+    "origin": [
+      "http://localhost:3000",
+      "http://localhost:6000",
+      "http://localhost:9002",
+      "https://*.cluster-*.cloudworkstations.dev"
+    ],
+    "method": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    "responseHeader": ["Content-Type", "Authorization"],
+    "maxAgeSeconds": 3600
+  }
+]

@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "kente-1",
+      "description": "Royal Gold Kente Cloth",
+      "imageUrl": "https://picsum.photos/seed/kente1/600/800",
+      "imageHint": "kente cloth"
+    },
+    {
+      "id": "kente-2",
+      "description": "Bonwire Special Weave",
+      "imageUrl": "https://picsum.photos/seed/kente2/600/800",
+      "imageHint": "african fabric"
+    },
+    {
+      "id": "kente-3",
+      "description": "Ancestral Pattern Stole",
+      "imageUrl": "https://picsum.photos/seed/kente3/600/800",
+      "imageHint": "weaving texture"
+    },
+    {
+      "id": "kente-4",
+      "description": "Modern Kente Fusion",
+      "imageUrl": "https://picsum.photos/seed/kente4/600/800",
+      "imageHint": "colorful textile"
+    },
+    {
+      "id": "kente-5",
+      "description": "Kente Necktie Accessory",
+      "imageUrl": "https://picsum.photos/seed/kente5/600/800",
+      "imageHint": "fashion accessory"
+    },
+    {
+      "id": "kente-6",
+      "description": "Ceremonial Kente Wrap",
+      "imageUrl": "https://picsum.photos/seed/kente6/600/800",
+      "imageHint": "traditional garment"
+    }
+  ]
+}

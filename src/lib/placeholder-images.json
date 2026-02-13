@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "kente-1",
+      "description": "Royal Gold Kente Cloth",
+      "imageUrl": "https://images.unsplash.com/photo-1667655966125-abae0f5823f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxrZW50ZSUyMGNsb3RofGVufDB8fHx8MTc3MDYxMjQwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kente cloth"
+    },
+    {
+      "id": "kente-2",
+      "description": "Bonwire Special Weave",
+      "imageUrl": "https://images.unsplash.com/photo-1768212565424-efa3a3852b81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhZnJpY2FuJTIwZmFicmljfGVufDB8fHx8MTc3MDYxMjQwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "african fabric"
+    },
+    {
+      "id": "kente-3",
+      "description": "Ancestral Pattern Stole",
+      "imageUrl": "https://images.unsplash.com/photo-1734136656115-96837d88e54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3ZWF2aW5nJTIwdGV4dHVyZXxlbnwwfHx8fDE3NzA2ODcwMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "weaving texture"
+    },
+    {
+      "id": "kente-4",
+      "description": "Modern Kente Fusion",
+      "imageUrl": "https://images.unsplash.com/photo-1712686422222-b2bdb134000f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMHRleHRpbGV8ZW58MHx8fHwxNzcwNTc2NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful textile"
+    },
+    {
+      "id": "kente-5",
+      "description": "Kente Necktie Accessory",
+      "imageUrl": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwYWNjZXNzb3J5fGVufDB8fHx8MTc3MDU4MDg2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion accessory"
+    },
+    {
+      "id": "kente-6",
+      "description": "Ceremonial Kente Wrap",
+      "imageUrl": "https://images.unsplash.com/photo-1732656673997-1df70c3fe132?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cmFkaXRpb25hbCUyMGdhcm1lbnR8ZW58MHx8fHwxNzcwNjg3MDA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traditional garment"
+    }
+  ]
+}

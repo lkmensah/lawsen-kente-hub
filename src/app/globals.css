@@ -1,0 +1,44 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 56% 95%; /* Soft Beige #F5F5DC */
+    --foreground: 25 76% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 25 76% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 76% 15%;
+    --primary: 51 100% 50%; /* Vibrant Gold #FFD700 */
+    --primary-foreground: 25 76% 15%;
+    --secondary: 25 76% 31%; /* Deep Brown #8B4513 */
+    --secondary-foreground: 60 56% 91%;
+    --muted: 60 20% 85%;
+    --muted-foreground: 25 30% 30%;
+    --accent: 51 100% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 25 20% 80%;
+    --input: 25 20% 80%;
+    --ring: 51 100% 50%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.kente-pattern {
+  background-image: radial-gradient(var(--primary) 1px, transparent 0);
+  background-size: 20px 20px;
+  background-position: -10px -10px;
+}

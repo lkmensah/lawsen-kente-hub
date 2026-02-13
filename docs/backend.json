@@ -1,0 +1,323 @@
+
+{
+  "entities": {
+    "Product": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Product",
+      "type": "object",
+      "description": "Represents a kente cloth (raw weave) or a fashion design (wearable).",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the product."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the product or design."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the image."
+        },
+        "price": {
+          "type": "number",
+          "description": "Price of the cloth or estimated design cost."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Mens", "Womens", "Accessories", "Bespoke"],
+          "description": "General category for filtering."
+        },
+        "productType": {
+          "type": "string",
+          "enum": ["Cloth", "Fashion Design"],
+          "description": "Distinguishes between raw cloth and finished fashion designs."
+        },
+        "collectionName": {
+          "type": "string",
+          "description": "The specific curated collection name."
+        },
+        "weaverName": {
+          "type": "string",
+          "description": "The name of the master weaver (for cloth)."
+        },
+        "designerName": {
+          "type": "string",
+          "description": "The name of the fashion designer (for wearable designs)."
+        },
+        "origin": {
+          "type": "string",
+          "description": "The specific community or studio of origin."
+        },
+        "uploadingUserId": {
+          "type": "string",
+          "description": "Reference to the Hub Manager."
+        },
+        "searchTerms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "imageUrl",
+        "price",
+        "category",
+        "productType",
+        "uploadingUserId"
+      ]
+    },
+    "Review": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Review",
+      "type": "object",
+      "description": "A customer review for a product.",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "productId": {
+          "type": "string"
+        },
+        "userName": {
+          "type": "string"
+        },
+        "rating": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "comment": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["productId", "userName", "rating", "comment", "createdAt"]
+    },
+    "BlogPost": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "BlogPost",
+      "type": "object",
+      "description": "A cultural story or journal entry about Kente heritage.",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "imageUrl": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["title", "content", "summary", "author", "imageUrl", "createdAt"]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user (Customer or Hub Manager).",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user."
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "displayName": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "email"
+      ]
+    },
+    "HeroSettings": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "HeroSettings",
+      "type": "object",
+      "description": "Represents the configuration for the homepage hero section.",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "imageUrl": {
+          "type": "string"
+        },
+        "primaryButtonText": {
+          "type": "string"
+        },
+        "secondaryButtonText": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "subtitle",
+        "imageUrl"
+      ]
+    },
+    "NewsletterSubscription": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "NewsletterSubscription",
+      "type": "object",
+      "description": "A user's newsletter subscription details.",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "subscribedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["email", "subscribedAt"]
+    },
+    "AnalyticsEvent": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "AnalyticsEvent",
+      "type": "object",
+      "description": "An internal tracker event for engagement metrics.",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["whatsapp_click"]
+        },
+        "itemId": {
+          "type": "string"
+        },
+        "itemName": {
+          "type": "string"
+        },
+        "itemType": {
+          "type": "string",
+          "enum": ["product", "blog", "cart"]
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["type", "itemId", "itemName", "itemType", "timestamp"]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user profiles."
+        }
+      },
+      {
+        "path": "/products/{productId}",
+        "definition": {
+          "entityName": "Product",
+          "schema": {
+            "$ref": "#/backend/entities/Product"
+          },
+          "description": "Stores curated raw cloth and fashion designs."
+        }
+      },
+      {
+        "path": "/products/{productId}/reviews/{reviewId}",
+        "definition": {
+          "entityName": "Review",
+          "schema": {
+            "$ref": "#/backend/entities/Review"
+          },
+          "description": "Stores customer reviews for specific products."
+        }
+      },
+      {
+        "path": "/blog/{blogId}",
+        "definition": {
+          "entityName": "BlogPost",
+          "schema": {
+            "$ref": "#/backend/entities/BlogPost"
+          },
+          "description": "Stores cultural journal entries."
+        }
+      },
+      {
+        "path": "/settings/hero",
+        "definition": {
+          "entityName": "HeroSettings",
+          "schema": {
+            "$ref": "#/backend/entities/HeroSettings"
+          },
+          "description": "Global homepage hero configuration."
+        }
+      },
+      {
+        "path": "/newsletter/{email}",
+        "definition": {
+          "entityName": "NewsletterSubscription",
+          "schema": {
+            "$ref": "#/backend/entities/NewsletterSubscription"
+          },
+          "description": "Stores newsletter signups."
+        }
+      },
+      {
+        "path": "/analytics/{eventId}",
+        "definition": {
+          "entityName": "AnalyticsEvent",
+          "schema": {
+            "$ref": "#/backend/entities/AnalyticsEvent"
+          },
+          "description": "Stores engagement analytics events."
+        }
+      }
+    ]
+  }
+}
